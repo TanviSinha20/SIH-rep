@@ -28,4 +28,11 @@
     "tailwindcss": "^4.1.13",
     "vite": "^7.1.2"
   }
+  "scripts": {
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject"
+}
+
 }
